@@ -2,25 +2,29 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleIdentifier</key>
-    <string>local.hourglass</string>
-    <key>CFBundleName</key>
-    <string>Hourglass</string>
-    <key>CFBundleDisplayName</key>
-    <string>Hourglass</string>
-    <key>CFBundleExecutable</key>
-    <string>Hourglass</string>
-    <key>CFBundlePackageType</key>
-    <string>APPL</string>
-    <key>CFBundleShortVersionString</key>
-    <string>1.0</string>
-    <key>CFBundleVersion</key>
-    <string>1</string>
-    <key>LSMinimumSystemVersion</key>
-    <string>14.0</string>
-    <key>LSUIElement</key>
-    <true/>
-    <key>NSHighResolutionCapable</key>
-    <true/>
+	<key>CFBundleDisplayName</key>
+	<string>Hourglass</string>
+	<key>CFBundleExecutable</key>
+	<string>Hourglass</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.hourglass</string>
+	<key>CFBundleName</key>
+	<string>Hourglass</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Hourglass shows your next meeting, holds hourly alerts during meetings and works out how much focus time is left.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Hourglass shows your next meeting and holds hourly alerts during meetings.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
 </dict>
 </plist>

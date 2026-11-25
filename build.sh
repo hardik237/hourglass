@@ -12,8 +12,11 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp .build/release/Hourglass "$APP/Contents/MacOS/Hourglass"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
-codesign --force --sign - "$APP" >/dev/null
-echo "Built $APP"
+# Sign with your Apple Development certificate when there is one, so macOS keeps
+# Calendar/Keychain permissions across rebuilds. Falls back to ad-hoc signing.
+IDENTITY=$(security find-identity -v -p codesigning 2>/dev/null | awk -F'"' '/Apple Development/ {print $2; exit}')
+codesign --force --sign "${IDENTITY:--}" "$APP" >/dev/null
+echo "Built $APP (signed: ${IDENTITY:-ad-hoc})"
 
 case "${1:-}" in
   install)
