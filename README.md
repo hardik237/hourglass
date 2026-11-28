@@ -2,6 +2,8 @@
 
 A 10-hour work-day countdown for the Mac that lives in the notch, like a Dynamic Island.
 
+<p align="center"><img src="docs/demo.gif" alt="Hourglass demo: the notch island at day start, the halfway check-in, the final hour and day done" width="600"></p>
+
 - **Compact island** around the notch: a draining ring on the left, time left on the right.
   Green, then amber after the halfway mark, then pulsing red in the final hour.
 - **Hover the notch** to open it: countdown with falling sand, your One Thing, the hour bar
@@ -77,3 +79,7 @@ during meetings, then shown when you're back.
 - `Windows.swift`: Settings, Plan Today, History, Recap windows
 - `Services.swift`: calendar, haptics, idle time, git scanning, Keychain, Claude API client
 - `StatusMenu.swift`, `Settings.swift`, `Snapshot.swift`, `main.swift`
+
+## License
+
+MIT. See [LICENSE](LICENSE).
